@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07111f">
+  <title>A/L STUDY OS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div>
+  <div class="ambient ambient-two"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <div class="brand">
+      <div class="brand-mark">A/L</div>
+      <div><strong>STUDY OS</strong><span>Build consistency</span></div>
+    </div>
+    <nav class="nav" id="nav">
+      <button class="nav-item active" data-view="dashboard"><span>⌂</span>Dashboard</button>
+      <button class="nav-item" data-view="calendar"><span>▦</span>Calendar</button>
+      <button class="nav-item" data-view="tasks"><span>✓</span>Daily tasks</button>
+      <button class="nav-item" data-view="timetable"><span>◷</span>Timetable</button>
+      <button class="nav-item" data-view="tests"><span>◈</span>Test tracker</button>
+      <button class="nav-item" data-view="mistakes"><span>!</span>Mistake notebook</button>
+      <button class="nav-item" data-view="notes"><span>≡</span>Notes</button>
+      <button class="nav-item" data-view="settings"><span>⚙</span>Settings</button>
+    </nav>
+  </aside>
+
+  <main class="main-shell">
+    <header class="topbar">
+      <button class="icon-button menu-button" id="menuButton" aria-label="Open menu">☰</button>
+      <div class="topbar-copy">
+        <span id="todayLabel"></span>
+        <strong id="headerTitle">Command Centre</strong>
+      </div>
+      <div class="topbar-actions">
+        <div class="active-timer" id="activeTimer" hidden>
+          <div class="timer-copy">
+            <span id="timerTask">Focus session</span>
+            <strong id="timerRemaining">25:00</strong>
+          </div>
+          <button class="mini-button" id="timerToggle" title="Pause timer" aria-label="Pause timer">Ⅱ</button>
+          <button class="mini-button" id="timerStop" title="End timer" aria-label="End timer">×</button>
+        </div>
+        <div class="save-state" id="saveState"><span></span>Local mode</div>
+        <button class="avatar" id="profileButton" title="Account">A</button>
+      </div>
+    </header>
+
+    <section id="view" class="view"></section>
+  </main>
+
+  <div class="toast-region" id="toastRegion"></div>
+  <div class="modal-backdrop" id="modalBackdrop" hidden>
+    <div class="modal" id="modal" role="dialog" aria-modal="true"></div>
+  </div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
